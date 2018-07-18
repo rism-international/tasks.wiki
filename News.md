@@ -1,4 +1,7 @@
 # ZR session
+- 040$b should have iso selection list
+- search for holdings has high priority  
+- print meeting in Leipzig can make proposals, but not decisions.  
 <sub>[2018-07-18]</sub>
 
 # OPAC release with responsive design
