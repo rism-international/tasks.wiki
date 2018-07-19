@@ -1,3 +1,7 @@
+# ZR IT department session      
+<sub>[2018-07-19]</sub>
+
+
 # ZR session
 - 040$b should have iso selection list
 - search for holdings has high priority  
