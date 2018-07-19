@@ -1,4 +1,7 @@
 # ZR IT department session      
+- Assistance for checking ICCU test environment
+- Organization concerning Muscat with Prints (Holdings)
+- Status of Sistina  
 <sub>[2018-07-19]</sub>
 
 # Muscat development zoom meeting
