@@ -1,6 +1,11 @@
 # ZR IT department session      
 <sub>[2018-07-19]</sub>
 
+# Muscat development zoom meeting
+- Muscat 4.2 will rollout next monday with dashboard and some backend code clearing  
+- Muscat 5 will have work model, new holding layout and Incipit search; rollout 2018 last quarter.  
+- Muscat 6 will have thesaurus (2019)  
+<sub>[2018-07-19]</sub>
 
 # ZR session
 - 040$b should have iso selection list
