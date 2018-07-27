@@ -1,3 +1,7 @@
+# ICCU Import
+- There are collection references to not existing records (eg. MUS/0136132 to MUS/0136139)  
+<sub>[2018-07-27]</sub>  
+
 # ZR IT department session      
 - Assistance for checking ICCU test environment
 - Organization concerning Muscat with Prints (Holdings)
