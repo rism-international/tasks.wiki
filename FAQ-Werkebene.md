@@ -15,7 +15,7 @@ Prinzipiell sollte in jedem Titel ein Schlagwort vergeben sein, das auf die Eino
 Bei einem Gattungsbegriff als Einordnungstitel korrespondiert dieser zumeist mit dem Schlagwort (650). Bitte benutzen Sie die Arbeitshilfe Einordnungstitel - Schlagworte im Anhang der Richtlinien.
 Neue Schlagwort-Einträge erfolgen in Absprache mit der Zentralredaktion."
 
-<b>Q: </b>Gibt es eine Aufstellung der derzeit genutzten Gattungsbegriffe? 
+<b>Q: </b>Gibt es eine Aufstellung der derzeit genutzten Gattungsbegriffe?  
 <b>A: </b>Wir haben momentan insgesamt 1.500 Gattunsbegriffe, diese können unter https://muscat.rism.info/admin/standard_terms abgerufen werden 
 
 <b>Q: </b>Gibt es die Möglichkeit, auch mehrere Gattungen einem Werk zuzuordnen?  
