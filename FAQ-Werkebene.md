@@ -4,6 +4,9 @@
 <b>Q: </b>Welche Entitäten sind mit der Werkebene verknuepft?  
 <b>A: </b>Werke sind zur Zeit (2018/04) als Objektrelationen verknüft mit Personen, Literatur und Genre. 
 
+<b>Q: </b>Wie werden Beziehungen zwischen Werken gekennzeichnet?  
+<b>A: </b>Solche Beziehungen können über Indikatoren angezeigt werden, z.B. "Vorlage". 
+
 <b>Q: </b>Können weitere Objektrelationen hinzugefügt werden?  
 <b>A: </b>Ja. Es ist z.B. geplant (2018/04), entsprechende neue Relationen hinzuzufügen, etwa Relation der Werke untereinander oder zu liturgischen Festen.
 
