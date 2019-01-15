@@ -3,7 +3,8 @@
 * Verknüpfung zu sonstigen Personen zugefügt in Marc 700
 * Verknüpfung zu Liturgischen Festen zugefügt in Marc 747
 * Verknüpfung zu anderen Werken zugefügt in Marc 930
-* Restrukturierung des Meberkungsfeldes in Marc 680
+* Restrukturierung des Bemerkungsfeldes in Marc 680
+* RDA registry Elemente im Hilfetext nachgetragen
 
 Offen sind folgende Punkte:
 - Originaler Schlüssel: im Marc-Standard gibt es kein analoges Feld in 031. Vorschlag: Anmerkung im Bemerkungsfeld zum Musikincipit 031$q
