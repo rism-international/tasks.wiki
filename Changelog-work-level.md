@@ -9,7 +9,7 @@
 
 Offen sind folgende Punkte:
 - Originaler Schlüssel: im Marc-Standard gibt es kein analoges Feld in 031. Vorschlag: Anmerkung im Bemerkungsfeld zum Musikincipit 031$q
-- Originales Text incipit: während der Marc-Standard in 031$t sogar die Angabe des vorliegenden Textes vorsieht, soll laut RISM-Richtlinien standardisiert werden. Vorschlag: Eingabe des Vorlage-Textes in 031$t
+- Originales Text incipit: während der Marc-Standard in 031$t sogar die Angabe des vorliegenden Textes vorsieht, soll laut RISM-Richtlinien (noch) standardisiert werden. Vorschlag: Eingabe des Vorlage-Textes in 031$t
 - Angabe weitere Gelegenheitsdaten: bisher wird mit Liturgischen Festen verknüpft, dazu ist die Trennung von "sakralen" bzw. "säkularen" Events inhaltlich kritisch. Vorschlag: Eingabe von Gelegenheitsdaten in Liturgischen Festen, Umbenennung dieses Normbestandes von "Liturgical Feasts" zu "Events"
 - Verlinkung zu (CD-)Aufnahmen (eventuell 856): hier könnte über URL auf eine externe ID einer Aufnahme gelinkt werden. Es sollte nur geklärt werden, welche offene standardisierte Datenbank dafür in Frage kommt.
 - Für Verknüfungen auf Werke gibt es zahlreiche Typen (z.B. "Werke A variiert Werk B", "Werk A paraphrasiert Werk B"). Welche Verknüpfungstypen sind möglich?
