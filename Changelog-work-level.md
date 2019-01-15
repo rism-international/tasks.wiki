@@ -5,6 +5,7 @@
 * Verknüpfung zu anderen Werken zugefügt in Marc 930
 * Restrukturierung des Bemerkungsfeldes in Marc 680
 * RDA registry Elemente im Hilfetext nachgetragen
+* Verbesserte Darstellung in der Vollanzeige
 
 Offen sind folgende Punkte:
 - Originaler Schlüssel: im Marc-Standard gibt es kein analoges Feld in 031. Vorschlag: Anmerkung im Bemerkungsfeld zum Musikincipit 031$q
