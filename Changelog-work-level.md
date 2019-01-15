@@ -6,6 +6,7 @@
 * Restrukturierung des Bemerkungsfeldes in Marc 680
 * RDA registry Elemente im Hilfetexten nachgetragen
 * Verbesserte Darstellung in der Vollanzeige
+* Verknüpfung zur Literatur als "Source data not found" in 675 zugefügt
 
 Offen sind folgende Punkte:
 - Originaler Schlüssel: im Marc-Standard gibt es kein analoges Feld in 031. Vorschlag: Anmerkung im Bemerkungsfeld zum Musikincipit 031$q
