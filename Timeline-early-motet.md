@@ -1,0 +1,8 @@
+- <strike>2018/11 SH make list of fields in Muscat work entity for KP</strike>
+- <strike>2018/12 SH list of mapping workmarccml -> RDA elements #380</strike>
+- <strike>2018/12 KP and WF reviewing field list and making list of new work field requests</strike>
+- <strike>2019/01-02 SH insert some (2-3) of the proposed fields with RDA basis</strike>
+- 2019/02-03 JS making some work catalog additions (eg Dufay)
+- 2019/03 Meeting of the project members: summary of the current state and ideas for presentation with the project paper
+- 2019/03-04 project proposal
+- 2019/Q4 decision about approval
