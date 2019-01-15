@@ -4,7 +4,7 @@
 * Verknüpfung zu Liturgischen Festen zugefügt in Marc 747
 * Verknüpfung zu anderen Werken zugefügt in Marc 930
 * Restrukturierung des Bemerkungsfeldes in Marc 680
-* RDA registry Elemente im Hilfetext nachgetragen
+* RDA registry Elemente im Hilfetexten nachgetragen
 * Verbesserte Darstellung in der Vollanzeige
 
 Offen sind folgende Punkte:
@@ -15,3 +15,4 @@ Offen sind folgende Punkte:
 - Für Verknüfungen auf Werke gibt es zahlreiche Typen (z.B. "Werke A variiert Werk B", "Werk A paraphrasiert Werk B"). Welche Verknüpfungstypen sind möglich?
 - Ähnlich bei Datierungen. Gegenwärtig habe ich nur "Date of origin"(Entstehungszeit) eingefügt. Git es noch mehr Typen, und welche?
 - Schließlich gilt dies auch noch für weitere Personen: was für Funktionen können Personen noch bei Werken ausüben (analog etwa zu "Textverfasser")?
+- Für die meisten Felder der Werkebene fehlen noch weitergehende Richtlinien.
