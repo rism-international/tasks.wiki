@@ -1,0 +1,8 @@
+- Thesaurus
+- Template change
+- API
+- OPAC for authorities
+- DB change to Postgreql
+- OAI provider
+- PDF export as Muscat action
+- Extend of institutions and secondary literature
